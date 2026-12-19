@@ -1,0 +1,13 @@
+Una herramienta completa diseñada para automatizar y optimizar diferentes actividades del juego. Cuenta con múltiples sistemas de automatización y administración que ofrecen un mayor control sobre la caza, el entrenamiento, las mascotas y las mejoras.
+
+Hunting: Incluye Auto Hunt con detección y selección automática de objetivos, configuración de alcance y tiempo entre disparos. Permite establecer prioridades personalizadas por mutación, tier y animal, además de utilizar sistemas de selección inteligente de objetivos y teletransporte.
+
+Training: Automatiza el entrenamiento mediante Auto Train, desplazamiento automático hacia la zona de entrenamiento y opciones para gestionar los clics y sus intervalos.
+
+Pet Manager: Ofrece herramientas para administrar tus mascotas, incluyendo Auto Sell basado en valor, filtros por tiers y mutaciones, protección de mascotas limitadas, equipadas o con sombrero, y Auto Equip Best para mantener equipadas las mejores mascotas disponibles.
+
+Upgrades: Incorpora sistemas de compra y equipamiento automático de las mejores armas, además de mejoras automáticas para las áreas de granja y entrenamiento.
+
+Info: Incluye información del script, créditos, enlaces sociales, selección de idioma y protección para detectar actualizaciones del juego y mantener la compatibilidad.
+
+Cada apartado cuenta con configuraciones independientes para adaptar la automatización a tus preferencias.
